@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pycache
+*.egg-info/
+*.egg
+.pytest_cache/
+dist/
+build/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Claude
+.claude/settings.local.json
+
+# Temp files
+*.tmp
